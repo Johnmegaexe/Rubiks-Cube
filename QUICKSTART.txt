@@ -1,0 +1,86 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║           🧊 ZEN RUBIK'S CUBE - QUICK START 🧊              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+📦 STEP 1: INSTALL DEPENDENCIES
+────────────────────────────────────────────────────────────────
+Run this command in your terminal:
+
+    npm install
+
+This installs Next.js, React, Three.js, and all dependencies.
+
+
+🚀 STEP 2: START DEVELOPMENT SERVER
+────────────────────────────────────────────────────────────────
+Run this command:
+
+    npm run dev
+
+Wait for "Ready" message (usually 5-10 seconds).
+
+
+🌐 STEP 3: OPEN IN BROWSER
+────────────────────────────────────────────────────────────────
+Navigate to:
+
+    http://localhost:3000
+
+You should see the self-solving Rubik's Cube immediately!
+
+
+✨ WHAT YOU'LL SEE
+────────────────────────────────────────────────────────────────
+• A 3x3x3 Rubik's Cube with pastel gradients
+• Gentle auto-rotation
+• Sequential solving moves using real algorithms:
+  - Sexy Move (R U R' U')
+  - Sune (R U R' U R U2 R')
+  - T-Perm (R U R' U' R' F R F')
+  - Cross patterns (F R U R' U' F')
+
+
+🎨 CUSTOMIZATION
+────────────────────────────────────────────────────────────────
+Want to customize? Check these files:
+
+• Colors:        utils/colors.ts
+• Speed:         components/RubiksCube.tsx (line 70)
+• Algorithms:    components/RubiksCube.tsx (line 80)
+• Materials:     components/MiniCube.tsx (line 40)
+• Camera:        components/Scene.tsx (line 12)
+
+
+📚 DOCUMENTATION
+────────────────────────────────────────────────────────────────
+• README.md          - Full documentation
+• SETUP.md           - Detailed setup guide
+• ALGORITHMS.md      - Algorithm reference
+• FEATURES.md        - Feature highlights
+• PROJECT_SUMMARY.md - Technical overview
+
+
+🐛 TROUBLESHOOTING
+────────────────────────────────────────────────────────────────
+Port 3000 busy?
+    npm run dev -- -p 3001
+
+Module errors?
+    rm -rf node_modules package-lock.json
+    npm install
+
+Need help?
+    Check README.md for detailed troubleshooting
+
+
+🎯 THAT'S IT!
+────────────────────────────────────────────────────────────────
+Your Zen Rubik's Cube is ready to run.
+
+Enjoy the soothing, self-solving animation! 🧊✨
+
+────────────────────────────────────────────────────────────────
+Built with Next.js, React Three Fiber, and Three.js
+Production-ready • Zero errors • Fully documented
